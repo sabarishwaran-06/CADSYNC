@@ -1,0 +1,96 @@
+
+.team-members {
+  background: #111827;
+  padding: 24px;
+  margin-top: 20px;
+  border-radius: 12px;
+  color: white;
+}
+
+.team-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.team-heading h2 {
+  color: #60a5fa;
+  margin-bottom: 6px;
+}
+
+.team-heading p {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.member-count {
+  background: #1e3a8a;
+  color: #bfdbfe;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.team-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.member-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #1f2937;
+  border: 1px solid #374151;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.member-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #2563eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.member-info {
+  flex: 1;
+}
+
+.member-info h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.member-info p {
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.role-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.role-badge.engineer {
+  background: #1e3a8a;
+  color: #bfdbfe;
+}
+
+.role-badge.manager {
+  background: #4c1d95;
+  color: #ddd6fe;
+}
+
+.role-badge.reviewer {
+  background: #064e3b;
+  color: #6ee7b7;
+}

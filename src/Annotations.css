@@ -1,0 +1,504 @@
+
+/* =================================
+   CADSYNC - ANNOTATIONS WORKSPACE
+================================= */
+
+.annotations {
+  width: 100%;
+  max-width: 1500px;
+  margin: auto;
+  padding: 28px 32px 55px;
+  color: #e8eef8;
+  box-sizing: border-box;
+}
+
+.annotations * {
+  box-sizing: border-box;
+}
+
+/* Header */
+
+.annotation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.annotation-overline {
+  color: #8295b5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.annotation-header h2 {
+  margin: 9px 0;
+  font-size: 27px;
+  font-weight: 700;
+  color: #f1f5fb;
+}
+
+.annotation-header p,
+.annotation-form-heading p,
+.annotation-list-header p {
+  margin: 0;
+  color: #91a4c4;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.annotation-total {
+  min-width: 145px;
+  padding: 16px 20px;
+  background: #14243a;
+  border: 1px solid #293b55;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.annotation-total strong {
+  display: block;
+  color: #60a5fa;
+  font-size: 25px;
+}
+
+.annotation-total span {
+  color: #91a4c4;
+  font-size: 11px;
+}
+
+/* Notification */
+
+.annotation-notification {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #164e3b;
+  color: #bbf7d0;
+  padding: 13px 16px;
+  border-radius: 8px;
+  margin: 15px 0;
+  border-left: 4px solid #22c55e;
+  font-size: 13px;
+}
+
+.annotation-notification button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Summary Cards */
+
+.annotation-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.annotation-stat {
+  padding: 19px;
+  background: #14243a;
+  border: 1px solid #293b55;
+  border-radius: 10px;
+}
+
+.annotation-stat span {
+  display: block;
+  color: #91a4c4;
+  font-size: 12px;
+}
+
+.annotation-stat strong {
+  display: block;
+  margin-top: 10px;
+  color: #e8eef8;
+  font-size: 25px;
+}
+
+.open-stat {
+  border-top: 3px solid #60a5fa;
+}
+
+.review-stat {
+  border-top: 3px solid #f59e0b;
+}
+
+.resolved-stat {
+  border-top: 3px solid #22c55e;
+}
+
+/* Annotation Form */
+
+.annotation-form {
+  padding: 24px;
+  margin-bottom: 28px;
+  background: #14243a;
+  border: 1px solid #293b55;
+  border-radius: 12px;
+}
+
+.annotation-form-heading {
+  margin-bottom: 22px;
+}
+
+.annotation-form-heading h3,
+.annotation-list-header h3 {
+  margin: 0 0 7px;
+  color: #e8eef8;
+  font-size: 17px;
+}
+
+.annotation-fields {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.annotation-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #b9c8dc;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.annotation-form input,
+.annotation-form select,
+.annotation-form textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #344963;
+  border-radius: 7px;
+  background: #0e1b2d;
+  color: #e8eef8;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.annotation-form input:focus,
+.annotation-form select:focus,
+.annotation-form textarea:focus {
+  border-color: #4f8cff;
+  box-shadow: 0 0 0 3px rgba(79, 140, 255, 0.1);
+}
+
+.annotation-form textarea {
+  resize: vertical;
+  min-height: 105px;
+}
+
+.annotation-comment-label {
+  margin-bottom: 20px;
+}
+
+.annotation-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.annotation-submit-btn,
+.annotation-cancel-btn {
+  padding: 11px 19px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.annotation-submit-btn {
+  background: #2563eb;
+  border: 1px solid #3b82f6;
+  color: white;
+}
+
+.annotation-submit-btn:hover {
+  background: #1d4ed8;
+}
+
+.annotation-cancel-btn {
+  background: transparent;
+  border: 1px solid #40516a;
+  color: #cbd5e1;
+}
+
+/* Review Management */
+
+.annotation-management {
+  padding: 23px;
+  background: #14243a;
+  border: 1px solid #293b55;
+  border-radius: 12px;
+}
+
+.annotation-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.annotation-list-header > span {
+  padding: 7px 11px;
+  background: #22334c;
+  color: #b9c8dc;
+  border-radius: 6px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+/* Toolbar */
+
+.annotation-toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.annotation-toolbar input,
+.annotation-toolbar select {
+  padding: 11px 13px;
+  border: 1px solid #344963;
+  border-radius: 7px;
+  background: #0e1b2d;
+  color: #e8eef8;
+  outline: none;
+  font-size: 12px;
+}
+
+.annotation-toolbar input {
+  flex: 1;
+  min-width: 0;
+}
+
+.annotation-toolbar select {
+  min-width: 150px;
+}
+
+.annotation-toolbar input:focus,
+.annotation-toolbar select:focus {
+  border-color: #4f8cff;
+}
+
+/* Individual Records */
+
+.annotation-records {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.annotation-record {
+  min-width: 0;
+  padding: 19px;
+  background: #101e32;
+  border: 1px solid #293b55;
+  border-radius: 10px;
+  transition: border-color 0.2s ease;
+}
+
+.annotation-record:hover {
+  border-color: #48617f;
+}
+
+.annotation-record-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.annotation-component-label {
+  color: #8295b5;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.annotation-record h4 {
+  margin: 7px 0 0;
+  color: #e8eef8;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.annotation-priority {
+  padding: 5px 9px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.annotation-priority.high {
+  background: rgba(239, 83, 80, 0.13);
+  color: #ff8582;
+}
+
+.annotation-priority.medium {
+  background: rgba(245, 158, 11, 0.13);
+  color: #fbbf24;
+}
+
+.annotation-priority.low {
+  background: rgba(34, 197, 94, 0.12);
+  color: #4ade80;
+}
+
+.annotation-record-text {
+  margin: 18px 0;
+  color: #c0ccdc;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.annotation-record-meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #293b55;
+  color: #8295b5;
+  font-size: 10px;
+}
+
+.annotation-record-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 16px;
+}
+
+.annotation-record-footer label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #91a4c4;
+  font-size: 10px;
+}
+
+.annotation-record-footer select {
+  padding: 8px 10px;
+  border: 1px solid #344963;
+  border-radius: 6px;
+  background: #17283e;
+  color: #e8eef8;
+  font-size: 11px;
+  outline: none;
+}
+
+.annotation-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.annotation-edit-btn,
+.annotation-delete-btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: transparent;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.annotation-edit-btn {
+  border: 1px solid #3b82f6;
+  color: #93c5fd;
+}
+
+.annotation-delete-btn {
+  border: 1px solid #ef5350;
+  color: #ff8582;
+}
+
+.annotation-edit-btn:hover {
+  background: rgba(59, 130, 246, 0.12);
+}
+
+.annotation-delete-btn:hover {
+  background: rgba(239, 83, 80, 0.12);
+}
+
+/* Empty State */
+
+.annotation-empty {
+  grid-column: 1 / -1;
+  padding: 45px 20px;
+  text-align: center;
+  border: 1px dashed #344963;
+  border-radius: 9px;
+}
+
+.annotation-empty h3 {
+  color: #dce7f8;
+  font-size: 15px;
+}
+
+.annotation-empty p {
+  color: #8295b5;
+  font-size: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .annotation-records {
+    grid-template-columns: 1fr;
+  }
+
+  .annotation-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .annotations {
+    padding: 20px 14px 40px;
+  }
+
+  .annotation-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .annotation-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .annotation-toolbar {
+    flex-direction: column;
+  }
+
+  .annotation-toolbar select {
+    width: 100%;
+  }
+
+  .annotation-form,
+  .annotation-management {
+    padding: 16px;
+  }
+
+  .annotation-record-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .annotation-total {
+    width: 100%;
+  }
+}
