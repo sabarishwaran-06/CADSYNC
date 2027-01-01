@@ -1,16 +1,128 @@
-# React + Vite
+# CADSYNC – Collaborative CAD Viewer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**A Modern Web-Based 3D CAD Model Viewing and Collaboration Platform**
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+CADSYNC is a web-based CAD viewer application designed to simplify 3D model visualization, project management, model comparison, and team collaboration.
 
-## React Compiler
+The platform provides an organized workspace where users can upload, view, compare, annotate, and manage their CAD projects through a professional interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Key Features
 
-## Expanding the ESLint configuration
+- **Dashboard** – Overview of projects and workspace activities.
+- **My Projects** – Manage projects and monitor project status.
+- **3D Model Viewer** – View and interact with 3D CAD models.
+- **Model Comparison** – Compare different CAD models.
+- **Annotations** – Add notes and annotations to models.
+- **History** – Track previous project activities.
+- **Team Collaboration** – Manage team-related workspace activities.
+- **User Authentication** – Register and log in securely.
+- **Settings** – Manage profile, security, preferences, and workspace settings.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technology Stack
+
+### Frontend
+- React.js
+- JavaScript
+- Vite
+- CSS
+- Three.js
+- React Three Fiber
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+- bcryptjs
+
+## Project Structure
+
+```text
+CADSYNC/
+├── server/
+│   ├── config/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   └── server.js
+├── src/
+│   ├── pages/
+│   ├── App.jsx
+│   ├── Settings.jsx
+│   └── main.jsx
+├── public/
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/sabarishwaran-06/CADSYNC.git
+cd CADSYNC
+```
+
+### 2. Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+### 3. Install Backend Dependencies
+
+```bash
+cd server
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file inside the `server` folder:
+
+```env
+PORT=5000
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+```
+
+### 5. Start the Backend
+
+```bash
+node server.js
+```
+
+### 6. Start the Frontend
+
+Open another terminal in the project root:
+
+```bash
+npm run dev
+```
+
+Open the local development URL displayed in the terminal.
+
+## Security
+
+- Password hashing using bcryptjs.
+- JWT-based authentication.
+- Environment variables for sensitive configuration.
+- Database credentials are excluded from version control.
+
+## Future Enhancements
+
+- Advanced CAD file format support.
+- Real-time multi-user collaboration.
+- Cloud-based project storage.
+- Advanced model annotation tools.
+- Role-based team permissions.
+- Detailed project activity reports.
+
+## License
+
+This project is intended for educational and development purposes.
